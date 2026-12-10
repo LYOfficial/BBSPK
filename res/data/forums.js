@@ -716,9 +716,10 @@ const db_forums = [
     {
         title: "MCBBS 2nd",
         url: "https://mcbbs.app",
-        state: "up",
+        state: "close",
         createdAt: "2024/02/25",
-        updatedAt: "2024/12/04",
+        closedAt: "2026/12/10",
+        updatedAt: "2026/12/10",
         hasICP: "no",
         hasNetSec: "no",
         note: "非大陆服务器。",
