@@ -27,6 +27,26 @@ const db_forums = [
         reference: []
     },
     {
+        title: "麦块 · 我的世界中文社区",
+        url: "https://mckuai.net/",
+        state: "up",
+        createdAt: "2015/04/01",
+        updatedAt: "2026/12/18",
+        hasICP: "yes",
+        hasNetSec: "yes",
+        note: "提供玩家交流、攻略问答、服务器发布和模组、地图等资源分享。站方提供的建站时间为 2015 年 4 月",
+        reference: [
+            {
+                title: "麦块论坛",
+                url: "https://mckuai.net/bbs"
+            },
+            {
+                title: "关于麦块",
+                url: "https://mckuai.net/about"
+            }
+        ]
+    },
+    {
         title: "网易我的世界论坛",
         url: "https://mc.netease.com",
         state: "close",
